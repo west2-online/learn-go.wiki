@@ -88,7 +88,7 @@ go get -u github.com/go-delve/delve/cmd/dlv
 | args    | 调试时给程序传递的参数                                       |
 | env     | 调试时的环境变量                                             |
 
-其实还有别的参数变量，后面会提供一个相对完整的列表，也可以直接在微软官方文档中查看
+更多的属性及内容，可以参考文末的Reference
 
 ## 调试
 ### 环境准备
@@ -140,3 +140,8 @@ make experimental node=0 # 启动实验性模块的0号节点
 开始调试前，注意当前选中的文件应当是`client`文件夹内的`main.go`（或者把`launch.json`中的`program`改为这个文件的绝对地址）
 
 调试开始后会在此处停下，然后你可以选择`单步跳入`进入这个方法的实现，探索具体的实现过程
+
+## Reference
+
+1. [github - golang/vscode-go Debugging](https://github.com/golang/vscode-go/blob/master/docs/debugging.md)
+2. [segmentfault - VS Code断点调试golang](https://segmentfault.com/a/1190000018671207)
